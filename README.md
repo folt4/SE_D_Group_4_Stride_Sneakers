@@ -143,13 +143,4 @@ SE_D_Group_4_Stride_Sneakers/
 │       ├── 26i-3197/iict-ayg-transcript.md & session-01.md
 │       └── 26i-3276/session-01.md
 └── README.md
-```
-
----
-
-## How to Run Locally
-
-```bash
-python -m http.server 8080
-```
-Then open `http://localhost:8080/index.html` in your browser.
+Thank you that one for stride X Folt
