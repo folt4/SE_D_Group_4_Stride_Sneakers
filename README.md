@@ -124,6 +124,7 @@ SE_D_Group_4_Stride_Sneakers/
 │   ├── logo.svg
 │   └── logo-mark.svg
 ├── docs/
+│   ├── Prototype_and_Feedback_Report.pdf
 │   ├── prototype-photos/
 │   │   ├── 26i-3172_prototype.jpeg
 │   │   ├── 26i-3185_prototype.jpeg
@@ -137,10 +138,23 @@ SE_D_Group_4_Stride_Sneakers/
 │   │   ├── 26i-3197_session1.jpeg .. session4.jpeg
 │   │   └── 26i-3276_session1.jpeg .. session2.jpeg
 │   └── ai-logs/
-│       ├── 26i-3172/stride-chat-export.md
-│       ├── 26i-3185/session-01.md
-│       ├── 26i-3195/iict-ayg-transcript.md
-│       ├── 26i-3197/iict-ayg-transcript.md & session-01.md
-│       └── 26i-3276/session-01.md
+│       ├── 26i-3172/
+│       │   ├── stride-chat-export.json
+│       │   └── stride-chat-export.md
+│       ├── 26i-3185/
+│       │   └── STRIDE_Chat_Session_Hanniya_Rehan_26i-3185.json
+│       ├── 26i-3195/
+│       │   ├── iict-ayg-transcript.md
+│       │   └── raw/ (transcript.jsonl, transcript_full.jsonl)
+│       ├── 26i-3197/
+│       │   ├── cli-chat-sessions.md
+│       │   ├── iict-ayg-transcript.md
+│       │   ├── session-01.md
+│       │   ├── transcript.jsonl
+│       │   └── cli-transcript-*.jsonl (4 session logs)
+│       └── 26i-3276/
+│           ├── Ai CHat log sessions.txt
+│           ├── transcript.jsonl
+│           └── transcript_full.jsonl
 └── README.md
-Thank you that one for stride X Folt
+```
