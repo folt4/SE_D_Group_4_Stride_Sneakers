@@ -83,9 +83,7 @@
 | **Aazar Khan** | `26i-3197` | `@folt4` | `i263197` | 10. `pages/wishlist.html`<br>11. `pages/cart.html`<br>12. `pages/checkout.html` | Persistent wishlist, reactive shopping bag with quantity steppers, promo code engine, 4-part checkout with order creation |
 | **Maryam Zafar** | `26i-3276` | `@maryamzaf9876` | `i263276` | 13. `pages/order-confirmation.html`<br>14. `pages/orders.html`<br>15. `pages/track-order.html` | Order confirmation receipt & print invoice, order history ledger, 5-stage live shipment tracking stepper & simulator |
 
-*(Shared utility page: `pages/size-guide.html`)*
 
----
 
 ## Repository Structure
 
